@@ -1,0 +1,42 @@
+# NAME: TikTok
+# AUTHOR: LQ-wbd
+# REPO: https://github.com/LQ-wbd/rules
+# UPDATED: 2026-12-10
+# HOST: 2
+# HOST-SUFFIX: 28
+# HOST-KEYWORD: 2
+# USER-AGENT: 1
+# TOTAL: 33
+HOST,lf16-effectcdn.byteeffecttos-g.com,TikTok
+HOST,lf16-pkgcdn.pitaya-clientai.com,TikTok
+HOST-SUFFIX,bytedapm.com,TikTok
+HOST-SUFFIX,bytegecko-i18n.com,TikTok
+HOST-SUFFIX,byteimg.com,TikTok
+HOST-SUFFIX,byteintlapi.com,TikTok
+HOST-SUFFIX,byteoversea.com,TikTok
+HOST-SUFFIX,ibytedtos.com,TikTok
+HOST-SUFFIX,ibyteimg.com,TikTok
+HOST-SUFFIX,ipstatp.com,TikTok
+HOST-SUFFIX,isnssdk.com,TikTok
+HOST-SUFFIX,muscdn.com,TikTok
+HOST-SUFFIX,pstatp.com,TikTok
+HOST-SUFFIX,sgpstatp.com,TikTok
+HOST-SUFFIX,sgsnssdk.com,TikTok
+HOST-SUFFIX,snssdk.com,TikTok
+HOST-SUFFIX,tik-tokapi.com,TikTok
+HOST-SUFFIX,tlivecdn.com,TikTok
+HOST-SUFFIX,tlivepush.com,TikTok
+HOST-SUFFIX,ttadsmanager.com,TikTok
+HOST-SUFFIX,ttapis.com,TikTok
+HOST-SUFFIX,ttdns1.com,TikTok
+HOST-SUFFIX,ttdns2.com,TikTok
+HOST-SUFFIX,ttdns3.com,TikTok
+HOST-SUFFIX,ttdns4.com,TikTok
+HOST-SUFFIX,ttlivecdn.com,TikTok
+HOST-SUFFIX,ttoversea.net,TikTok
+HOST-SUFFIX,ttoverseaus.net,TikTok
+HOST-SUFFIX,ttwebview.com,TikTok
+HOST-SUFFIX,ttwstatic.com,TikTok
+HOST-KEYWORD,musical.ly,TikTok
+HOST-KEYWORD,tiktok,TikTok
+USER-AGENT,TikTok*,TikTok

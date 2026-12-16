@@ -1,0 +1,9 @@
+# NAME: Xiaohongshu
+# AUTHOR: LQ-wbd
+# REPO: https://github.com/LQ-wbd/rules
+# UPDATED: 2026-12-05
+payload:
+  - DOMAIN-SUFFIX,xhscdn.com
+  - DOMAIN-SUFFIX,xhslink.cn
+  - DOMAIN-SUFFIX,xhslink.com
+  - DOMAIN-SUFFIX,xiaohongshu.com

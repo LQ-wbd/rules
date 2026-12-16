@@ -1,0 +1,10 @@
+# NAME: TencentVideo
+# AUTHOR: LQ-wbd
+# REPO: https://github.com/LQ-wbd/rules
+# UPDATED: 2026-12-03
+payload:
+  - DOMAIN-SUFFIX,tencentvideo.com
+  - DOMAIN-SUFFIX,tenvideo.com
+  - DOMAIN-SUFFIX,v.qq.com
+  - DOMAIN-SUFFIX,video.qq.com
+  - DOMAIN-SUFFIX,wetv.vip

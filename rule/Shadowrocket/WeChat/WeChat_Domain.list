@@ -1,0 +1,13 @@
+# NAME: WeChat_Domain
+# AUTHOR: LQ-wbd
+# REPO: https://github.com/LQ-wbd/rules
+# UPDATED: 2026-12-11
+# DOMAIN-SUFFIX: 7
+# TOTAL: 7
+DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,servicewechat.com
+DOMAIN-SUFFIX,wechat.com
+DOMAIN-SUFFIX,weixin.qq.com
+DOMAIN-SUFFIX,weixin110.qq.com
+DOMAIN-SUFFIX,wx.qq.com
+DOMAIN-SUFFIX,wx2.qq.com

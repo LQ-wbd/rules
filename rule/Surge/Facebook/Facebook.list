@@ -1,0 +1,44 @@
+# NAME: Facebook
+# AUTHOR: LQ-wbd
+# REPO: https://github.com/LQ-wbd/rules
+# UPDATED: 2026-12-11
+# DOMAIN-SUFFIX: 20
+# DOMAIN-KEYWORD: 1
+# IP-CIDR: 13
+# USER-AGENT: 1
+# TOTAL: 35
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fb.watch
+DOMAIN-SUFFIX,fbaddins.com
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,oculus3d.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusconnect.com
+DOMAIN-KEYWORD,facebook
+IP-CIDR,103.4.96.0/22,no-resolve
+IP-CIDR,157.240.0.0/16,no-resolve
+IP-CIDR,173.252.64.0/18,no-resolve
+IP-CIDR,179.60.192.0/22,no-resolve
+IP-CIDR,185.60.216.0/22,no-resolve
+IP-CIDR,204.15.20.0/22,no-resolve
+IP-CIDR,31.13.24.0/21,no-resolve
+IP-CIDR,31.13.64.0/18,no-resolve
+IP-CIDR,45.64.40.0/22,no-resolve
+IP-CIDR,66.220.144.0/20,no-resolve
+IP-CIDR,69.171.224.0/19,no-resolve
+IP-CIDR,69.63.176.0/20,no-resolve
+IP-CIDR,74.119.76.0/22,no-resolve
+USER-AGENT,facebookexternalhit*
